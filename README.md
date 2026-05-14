@@ -4,7 +4,7 @@
 ![MySQL](https://img.shields.io/badge/MySQL-Server-00000F?style=for-the-badge&logo=mysql&logoColor=white)
 ![JDBC](https://img.shields.io/badge/JDBC-Data_Access-blue?style=for-the-badge)
 
-[cite_start]Welcome to the **Hotel Reservation System**, a robust and interactive console-based Java application developed as part of the **CodeAlpha Internship**[cite: 76]. 
+Welcome to the **Hotel Reservation System**, a robust and interactive console-based Java application developed as part of the **CodeAlpha Internship**. 
 
 This project simulates a real-world hotel booking environment. [cite_start]It allows users to search for available rooms across different categories, process simulated payments, generate unique booking IDs, and manage their reservations—all backed by a secure MySQL database to ensure data persistence and transaction integrity[cite: 76, 94].
 
@@ -12,17 +12,17 @@ This project simulates a real-world hotel booking environment. [cite_start]It al
 
 ## ✨ Features
 
-- [cite_start]**Dynamic Room Browsing:** Search and view real-time available rooms categorized by type (Standard, Deluxe, Suite) and price per night[cite: 76, 101].
+- **Dynamic Room Browsing:** Search and view real-time available rooms categorized by type (Standard, Deluxe, Suite) and price per night.
 - **Booking & Payment Simulation:** Execute reservations with a built-in payment simulation. [cite_start]The system validates sufficient funds before confirming the booking and calculates any change due[cite: 76, 86].
-- [cite_start]**Reservation Management:** Instantly retrieve detailed booking information using a unique Reservation ID, or cancel active reservations to free up room availability[cite: 87, 88].
-- [cite_start]**Real-Time Data Sync:** Availability statuses are dynamically updated in the database the moment a room is booked or a reservation is canceled[cite: 101].
-- **ACID Compliant Transactions:** Uses JDBC `setAutoCommit(false)` to ensure that marking a room as unavailable and logging the reservation happen simultaneously. [cite_start]If one fails, the entire booking rolls back to prevent orphaned data[cite: 105, 106].
+- **Reservation Management:** Instantly retrieve detailed booking information using a unique Reservation ID, or cancel active reservations to free up room availability.
+- **Real-Time Data Sync:** Availability statuses are dynamically updated in the database the moment a room is booked or a reservation is canceled.
+- **ACID Compliant Transactions:** Uses JDBC `setAutoCommit(false)` to ensure that marking a room as unavailable and logging the reservation happen simultaneously. If one fails, the entire booking rolls back to prevent orphaned data[cite: 105, 106].
 
 ---
 
 ## 🏗️ Architecture & Design
 
-[cite_start]This project strictly adheres to Object-Oriented Programming (OOP) principles and implements the **DAO (Data Access Object) Pattern** to maintain a clean separation of concerns, making the code modular and enterprise-ready[cite: 108, 109]:
+This project strictly adheres to Object-Oriented Programming (OOP) principles and implements the **DAO (Data Access Object) Pattern** to maintain a clean separation of concerns, making the code modular and enterprise-ready:
 
 ### Project Structure
 ```text
